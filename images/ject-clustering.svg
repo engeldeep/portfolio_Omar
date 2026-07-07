@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="340" viewBox="0 0 600 340">
+  <rect width="600" height="340" fill="#243642" rx="12"/>
+  <circle cx="180" cy="170" r="80" fill="none" stroke="#629584" stroke-width="2" opacity="0.3"/>
+  <circle cx="300" cy="150" r="60" fill="none" stroke="#8FD9A8" stroke-width="2" opacity="0.4"/>
+  <circle cx="420" cy="180" r="70" fill="none" stroke="#629584" stroke-width="2" opacity="0.3"/>
+  <circle cx="150" cy="140" r="8" fill="#8FD9A8"/>
+  <circle cx="200" cy="200" r="8" fill="#629584"/>
+  <circle cx="250" cy="120" r="8" fill="#E2F1E7"/>
+  <circle cx="300" cy="180" r="8" fill="#8FD9A8"/>
+  <circle cx="350" cy="130" r="8" fill="#629584"/>
+  <circle cx="400" cy="200" r="8" fill="#E2F1E7"/>
+  <circle cx="450" cy="150" r="8" fill="#8FD9A8"/>
+  <circle cx="500" cy="190" r="8" fill="#629584"/>
+  <text x="300" y="60" text-anchor="middle" fill="#E2F1E7" font-family="Poppins, sans-serif" font-size="18" font-weight="600">K-Means Clustering</text>
+  <text x="300" y="310" text-anchor="middle" fill="#8FD9A8" font-family="Poppins, sans-serif" font-size="12" font-weight="600">Customer Segmentation  Add project-clustering.png</text>
+</svg>

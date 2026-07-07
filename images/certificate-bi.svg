@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="450" viewBox="0 0 600 450">
+  <defs>
+    <linearGradient id="cert" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#FFFFFF"/>
+      <stop offset="100%" style="stop-color:#E2F1E7"/>
+    </linearGradient>
+  </defs>
+  <rect width="600" height="450" fill="url(#cert)" rx="16" stroke="#629584" stroke-width="3"/>
+  <rect x="40" y="40" width="520" height="8" rx="4" fill="#629584" opacity="0.3"/>
+  <text x="300" y="120" text-anchor="middle" fill="#243642" font-family="Poppins, sans-serif" font-size="28" font-weight="700">Certificate of Completion</text>
+  <text x="300" y="170" text-anchor="middle" fill="#629584" font-family="Poppins, sans-serif" font-size="22" font-weight="600">Business Intelligence (BI)</text>
+  <text x="300" y="210" text-anchor="middle" fill="#243642" font-family="Poppins, sans-serif" font-size="16">Information Technology Institute (ITI)</text>
+  <line x1="150" y1="240" x2="450" y2="240" stroke="#8FD9A8" stroke-width="2"/>
+  <text x="300" y="280" text-anchor="middle" fill="#243642" font-family="Poppins, sans-serif" font-size="20" font-weight="600">Omar Reda</text>
+  <text x="300" y="320" text-anchor="middle" fill="#629584" font-family="Poppins, sans-serif" font-size="14">145 Training Hours " Aug  Sep 2025</text>
+  <text x="300" y="400" text-anchor="middle" fill="#8FD9A8" font-family="Poppins, sans-serif" font-size="12" font-weight="600">Replace with certificate-bi.png</text>
+</svg>
